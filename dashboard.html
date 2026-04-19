@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - SmartDuck</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+<h2>SmartDuck</h2>
+<a href="#">Overview</a>
+<a href="#">Temperature</a>
+<a href="#">Humidity</a>
+<a href="#">Reports</a>
+<a href="login.html">Logout</a>
+</div>
+
+<div class="main-content">
+<h1>Dashboard Overview</h1>
+
+<div id="notification" class="notification">
+⚠ Temperature Exceeded Safe Range!
+</div>
+
+<button onclick="showNotification()" class="btn">Test Alert</button>
+
+<div class="dashboard-cards">
+<div class="glass-card">
+<h3>Temperature</h3>
+<p>37.5°C</p>
+</div>
+<div class="glass-card">
+<h3>Humidity</h3>
+<p>65%</p>
+</div>
+</div>
+
+<canvas id="tempChart"></canvas>
+
+</div>
+
+</body>
+</html>

@@ -2,29 +2,29 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>SmartDuck Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - SmartDuck</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="script.js"></script>
 </head>
 <body class="login-body">
 
-<div class="floating-icons"></div>
-
 <div class="login-container glass">
-    <h2>SmartDuck System</h2>
+<h2>SmartDuck Login</h2>
 
-    <div class="role-toggle">
-        <button onclick="setRole('admin')">Admin</button>
-        <button onclick="setRole('farmer')">Farmer</button>
-    </div>
+<div class="role-toggle">
+<button onclick="setRole('admin')">Admin</button>
+<button onclick="setRole('farmer')">Farmer</button>
+</div>
 
-    <form id="loginForm">
-        <input type="text" placeholder="Username" required>
-        <input type="password" placeholder="Password" required>
-        <button type="submit" class="btn">Login</button>
-    </form>
+<form id="loginForm">
+<input type="text" placeholder="Username" required>
+<input type="password" placeholder="Password" required>
+<button type="submit" class="btn">Login</button>
+</form>
 
-    <p id="loginMessage"></p>
+<p id="loginMessage"></p>
+
 </div>
 
 </body>
